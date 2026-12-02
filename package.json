@@ -15,7 +15,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "@csstools/stylelint-formatter-github": "2.0.0",
+    "@csstools/stylelint-formatter-github": "3.0.0",
     "@netlify/plugin-csp-nonce": "1.6.5",
     "@shopify/prettier-plugin-liquid": "1.11.6",
     "dictionary-en": "4.0.0",
