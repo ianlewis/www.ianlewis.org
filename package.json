@@ -28,7 +28,7 @@
     "netlify-cli": "27.20.1",
     "picomatch": "4.0.7",
     "prettier": "3.10.1",
-    "renovate": "44.264.1",
+    "renovate": "45.12.1",
     "stylelint": "17.16.0",
     "stylelint-config-standard-scss": "17.0.0",
     "stylelint-scss": "7.5.0",
