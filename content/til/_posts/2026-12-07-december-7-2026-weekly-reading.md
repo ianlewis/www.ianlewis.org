@@ -4,9 +4,9 @@ title: "TIL: December 7, 2026 - Weekly Reading: Post-Quantum Cryptography"
 date: "2026-12-07 00:00:00 +0900"
 blog: til
 tags:
-- weekly-reading
-- ai
-- security
+    - weekly-reading
+    - ai
+    - security
 render_with_liquid: false
 ---
 

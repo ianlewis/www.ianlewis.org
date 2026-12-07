@@ -22,7 +22,7 @@ render_with_liquid: false
     My [notes](https://readwise.io/reader/shared/01m7rm5j2at1x75rqxesms174j) on
     Readwise.
 
-- [Silicon Valley Is Scrambling Now](https://www.theatlantic.com/newsletters/2026/11/karp-musk-trump-midterms/689534/) --  _David A. Graham, The Atlantic_
+- [Silicon Valley Is Scrambling Now](https://www.theatlantic.com/newsletters/2026/11/karp-musk-trump-midterms/689534/) -- _David A. Graham, The Atlantic_
 
     It was really disgusting to see the CEO's line up at the inauguration of
     Donald Trump so they could kiss the ring, only to now turn around and
