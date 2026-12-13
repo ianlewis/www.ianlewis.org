@@ -43,10 +43,10 @@ render_with_liquid: false
     and the OSS [Agent Substrate](https://ate.dev/).
 
     The actual process chain that is used to gain root access is quite tricky.
-    It involves a bug that allows executing syscalls using the a `systrap` stub
+    It involves a bug that allows executing syscalls using a `systrap` stub
     process's seccomp filter.
 
-    With other bugs, the attacker to replace the stub process with their own and
+    With other bugs, the attacker can replace the stub process with their own and
     cause file descriptor reuse to gain access to a host block FD. I'm sure an
     AI was used to find the vulnerability chain, but if it was a human who found
     it, I'd say this was quite clever.
