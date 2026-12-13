@@ -5,15 +5,17 @@
     // https://docs.renovatebot.com/upgrade-best-practices/#whats-in-the-configbest-practices-preset
     "config:best-practices",
 
-    // Update dependencies monthly
-    "schedule:monthly",
+    // Update dependencies quarterly. This strikes a balance between keeping
+    // dependencies up to date and avoiding too many PRs across many
+    // repositories.
+    "schedule:quarterly",
 
     // Add DCO sign-off
     ":gitSignOff",
 
     // Add Aqua present to allow updating CLI tools.
     // https://aquaproj.github.io/docs/guides/renovate/
-    "github>aquaproj/aqua-renovate-config#2.13.0",
+    "github>aquaproj/aqua-renovate-config#2.15.0",
 
     // Update version numbers in Makefile.
     // https://docs.renovatebot.com/presets-customManagers/#custommanagersmakefileversions
@@ -51,14 +53,21 @@
   // to date.
   lockFileMaintenance: {
     enabled: true,
-    // NOTE: Same as schedule:monthly preset.
+    // NOTE: Same as schedule:monthly preset. This is done because lock file
+    //       maintenance will catch security updates in transitive dependencies.
+    // TODO(github.com/ianlewis/repo-template/issues/570): Update schedule when
+    // security updates for transitive dependencies is supported.
     schedule: ["* 0-3 1 * *"],
+
+    automerge: true,
+    platformAutomerge: true,
   },
 
   // Enable git submodule updates.
   "git-submodules": {
     enabled: true,
-    // NOTE: Same as schedule:monthly preset.
+    // NOTE: Same as schedule:monthly preset. We do this more often than the
+    //       default because we want to ensure that we get security updates.
     schedule: ["* 0-3 1 * *"],
   },
 
@@ -80,6 +89,7 @@
       matchUpdateTypes: ["minor", "patch"],
       matchFileNames: [".aqua.yaml", ".aqua-checksums.json"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -93,6 +103,7 @@
       matchUpdateTypes: ["minor", "patch"],
       matchFileNames: ["**/Makefile", "**/*.mk"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -107,6 +118,7 @@
       matchUpdateTypes: ["minor", "patch"],
       pinDigests: true,
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -117,10 +129,55 @@
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
     },
     {
-      groupName: "pep621",
+      groupName: "python",
       matchManagers: ["pep621"],
       matchUpdateTypes: ["minor", "patch"],
+      matchDepTypes: [
+        "build-system.requires",
+        "project.dependencies",
+        "project.optional-dependencies",
+        "requires-python",
+      ],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
+      automerge: true,
+      platformAutomerge: true,
+    },
+    // NOTE: dependency-groups (PEP 725) in pep621 are sometimes used to specify
+    //       development dependencies. However, they sometimes also include
+    //       non-development dependencies. Development dependencies are usually
+    //       specified in a dependency-group named 'dev' so we check for that
+    //       name.
+    // See: https://docs.renovatebot.com/modules/manager/pep621/
+    {
+      groupName: "python",
+      matchManagers: ["pep621"],
+      matchUpdateTypes: ["minor", "patch"],
+      matchDepTypes: ["dependency-groups"],
+      matchJsonata: ["managerData.depGroup != 'dev'"],
+      commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
+      automerge: true,
+      platformAutomerge: true,
+    },
+    {
+      groupName: "python dev",
+      matchManagers: ["pep621"],
+      matchUpdateTypes: ["minor", "patch"],
+      matchDepTypes: ["tool.pdm.dev-dependencies", "tool.uv.dev-dependencies"],
+      commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
+      automerge: true,
+      platformAutomerge: true,
+    },
+    {
+      groupName: "python dev",
+      matchManagers: ["pep621"],
+      matchUpdateTypes: ["minor", "patch"],
+      matchDepTypes: ["dependency-groups"],
+      matchJsonata: ["managerData.depGroup = 'dev'"],
+      commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -130,10 +187,12 @@
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
     },
     {
-      groupName: "python",
+      groupName: "python dev",
       matchManagers: ["pip_requirements"],
       matchUpdateTypes: ["minor", "patch"],
+      matchFileNames: ["requirements-dev.txt"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -147,6 +206,9 @@
       matchManagers: ["npm"],
       matchDepTypes: ["dependencies"],
       matchUpdateTypes: ["minor", "patch"],
+
+      automerge: true,
+      platformAutomerge: true,
     },
     {
       groupName: "npm dev",
@@ -154,6 +216,7 @@
       matchUpdateTypes: ["minor", "patch"],
       matchDepTypes: ["devDependencies"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -167,6 +230,9 @@
       groupName: "ruby",
       matchManagers: ["bundler"],
       matchUpdateTypes: ["minor", "patch"],
+
+      automerge: true,
+      platformAutomerge: true,
     },
   ],
 }

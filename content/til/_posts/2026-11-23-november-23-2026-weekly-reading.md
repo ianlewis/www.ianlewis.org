@@ -12,7 +12,7 @@ render_with_liquid: false
 
 ## CEO Indiscretion
 
-- [Jensen Huang and the Myth of Indispensability](https://www.theatlantic.com/newsletters/2026/11/jensen-huang-indispensability-myth-nvidia-replacement/689483/) - _Will Gottsegen, The Atlantic_
+- [Jensen Huang and the Myth of Indispensability](https://www.theatlantic.com/newsletters/2026/11/jensen-huang-indispensability-myth-nvidia-replacement/689483/) -- _Will Gottsegen, The Atlantic_
 
     The idea that Jensen Huang could return as Nvidia's CEO after being
     unanimously fired by the board of directors is really something. Not having
@@ -22,7 +22,7 @@ render_with_liquid: false
     My [notes](https://readwise.io/reader/shared/01m7rm5j2at1x75rqxesms174j) on
     Readwise.
 
-- [Silicon Valley Is Scrambling Now](https://www.theatlantic.com/newsletters/2026/11/karp-musk-trump-midterms/689534/) _David A. Graham, The Atlantic_
+- [Silicon Valley Is Scrambling Now](https://www.theatlantic.com/newsletters/2026/11/karp-musk-trump-midterms/689534/) -- _David A. Graham, The Atlantic_
 
     It was really disgusting to see the CEO's line up at the inauguration of
     Donald Trump so they could kiss the ring, only to now turn around and
@@ -34,7 +34,7 @@ render_with_liquid: false
 
 ## Anthropic IPO
 
-- [Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html) - _Ashley Capoot, Leslie Picker, CNBC_
+- [Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html) -- _Ashley Capoot, Leslie Picker, CNBC_
 
     Anthropic's IPO raised over $81 billion, making it the largest IPO ever. The
     fact that they put out 90 pages of risk factors in their prospectus, and are
@@ -46,7 +46,7 @@ render_with_liquid: false
 
 ## Recent Security Incidents
 
-- [Rakuten Securities account information compromised in major data breach](https://www.japantimes.co.jp/business/2026/11/18/companies/rakuten-securities-unauthorized-access/) - _Ariana King, The Japan Times_
+- [Rakuten Securities account information compromised in major data breach](https://www.japantimes.co.jp/business/2026/11/18/companies/rakuten-securities-unauthorized-access/) -- _Ariana King, The Japan Times_
 
     Rakuten Securities, a Japanese online brokerage firm, confirmed that
     11.25 million accounts including personal bank account information were

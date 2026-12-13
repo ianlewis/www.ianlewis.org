@@ -10,7 +10,7 @@ gem "bigdecimal", "= 4.1.3"
 # gem and associated library.
 platforms :mingw, :x64_mingw, :mswin, :jruby do
   gem "tzinfo", "= 2.0.6"
-  gem "tzinfo-data", "= 1.2026.5"
+  gem "tzinfo-data", "= 1.2026.6"
 end
 
 # Performance-booster for watching directories on Windows
