@@ -80,6 +80,7 @@
       matchUpdateTypes: ["minor", "patch"],
       matchFileNames: [".aqua.yaml", ".aqua-checksums.json"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -93,6 +94,7 @@
       matchUpdateTypes: ["minor", "patch"],
       matchFileNames: ["**/Makefile", "**/*.mk"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -107,6 +109,7 @@
       matchUpdateTypes: ["minor", "patch"],
       pinDigests: true,
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -121,6 +124,7 @@
       matchManagers: ["pep621"],
       matchUpdateTypes: ["minor", "patch"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -134,6 +138,7 @@
       matchManagers: ["pip_requirements"],
       matchUpdateTypes: ["minor", "patch"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -154,6 +159,7 @@
       matchUpdateTypes: ["minor", "patch"],
       matchDepTypes: ["devDependencies"],
       commitMessageExtra: "to {{#if isPinDigest}}{{{newDigestShort}}}{{else}}{{#if isMajor}}{{prettyNewMajor}}{{else}}{{#if isSingleVersion}}{{prettyNewVersion}}{{else}}{{#if newValue}}{{{newValue}}}{{else}}{{{newDigestShort}}}{{/if}}{{/if}}{{/if}}{{/if}} [skip netlify]",
+
       automerge: true,
       platformAutomerge: true,
     },
@@ -167,6 +173,9 @@
       groupName: "ruby",
       matchManagers: ["bundler"],
       matchUpdateTypes: ["minor", "patch"],
+
+      automerge: true,
+      platformAutomerge: true,
     },
   ],
 }
