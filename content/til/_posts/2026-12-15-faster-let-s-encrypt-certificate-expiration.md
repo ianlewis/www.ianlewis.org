@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "TIL: Faster Let's Encrypt Certificate Expiration"
-date: "2026-12-15 00:00:00 +0900"
+date: "2026-12-15 11:10:00 +0900"
 blog: til
 tags:
     - security
