@@ -195,8 +195,10 @@ main {
 
     @media screen and (min-width: vars.$mobile-width + 1) {
       position: fixed;
+      height: calc(100vh - 45px);
       max-width: vars.$left-width;
       margin-top: 45px;
+      overflow-y: auto;
     }
 
     h2 {
