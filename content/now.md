@@ -4,8 +4,8 @@ title: "What I'm Doing Now"
 permalink: /now
 ---
 
-This page is meant to be simple view into what is going on in my life right now.
-Here are some things that I'm doing:
+This page is meant to be a simple view into what is going on in my life right
+now. Here are some things that I'm doing:
 
 {% if site.data.now.work %}
 
