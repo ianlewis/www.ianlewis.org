@@ -18,7 +18,7 @@ contribution rules for open source projects that I contribute to.
 
 I use AI in a number of ways when coding. I use [GitHub
 Copilot](https://github.com/features/copilot) for autocompletion of code
-snippets. I also use assign it issues and have it generate code for personal
+snippets. I also assign it issues and have it generate code for personal
 projects that generally don't receive outside contributions.
 
 I use AI terminal CLIs ([Codex CLI](https://learn.chatgpt.com/docs/codex/cli) at
@@ -29,17 +29,18 @@ understand it before committing it to a codebase.
 
 I currently use a set of scripts and Docker images I have created myself
 ([`coding-assistant-docker-images`](https://github.com/ianlewis/coding-assistant-docker-images/))
-to run AI harnesses in [gVisor](https://gvisor.dev/) sandbox. Dependencies are
+to run AI harnesses in a [gVisor](https://gvisor.dev/) sandbox. Dependencies are
 pinned to specific versions to minimize the risk of supply chain attacks.
 
 I find myself giving AI more and more complex tasks as I become more comfortable
-with it. However, am not yet comfortable using AI to act on my behalf using my
+with it. However, I am not yet comfortable using AI to act on my behalf using my
 credentials, to create issues, or changes to infrastructure environments.
 
 - 🟢 **Yes**: Using AI to autocomplete code snippets.
 - 🟢 **Yes**: Using AI to generate code that I understand and can
   review.
-- ⚠️ **Maybe**: Using AI producing code I don't understand with rigorous testing.
+- ⚠️ **Maybe**: Using AI to produce code I don't understand with rigorous
+  testing.
 - ❌ **No**: Using AI to produce code I don't understand without rigorous
   testing.
 - ❌ **No**: Using AI to act on my behalf using my credentials.
