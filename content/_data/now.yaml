@@ -1,0 +1,24 @@
+work:
+  company:
+    name: "Preferred Networks"
+    url: "https://www.preferred.jp/"
+  role:
+    title: "Software Engineer"
+    description: |
+      I help maintain Kubernetes-based systems used for machine learning (ML) and
+      artificial intelligence (AI) research.
+books:
+  - title: "The Rich and the Rest of Us: A Poverty Manifesto"
+    url: "https://www.goodreads.com/book/show/13587526-the-rich-and-the-rest-of-us"
+    authors:
+      - name: "Tavis Smiley"
+        url: "https://www.goodreads.com/author/show/464.Tavis_Smiley"
+      - name: "Cornel West"
+        url: "https://www.goodreads.com/author/show/6176.Cornel_West"
+games:
+  - name: "XCOM 2"
+    url: "https://store.steampowered.com/app/268500/XCOM_2/"
+shows:
+  - name: "Game of Thrones"
+    url: "https://www.imdb.com/title/tt0944947/"
+    season: 5

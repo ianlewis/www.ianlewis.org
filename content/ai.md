@@ -1,7 +1,6 @@
 ---
-layout: post
+layout: page
 title: "How I Use AI"
-date: 2026-12-18 09:00:00 +0900
 permalink: /ai
 render_with_liquid: false
 ---
