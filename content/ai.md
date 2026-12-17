@@ -34,7 +34,8 @@ pinned to specific versions to minimize the risk of supply chain attacks.
 
 I find myself giving AI more and more complex tasks as I become more comfortable
 with it. However, I am not yet comfortable using AI to act on my behalf using my
-credentials, to create issues, or changes to infrastructure environments.
+credentials, to create issues, or to make changes to infrastructure
+environments.
 
 - 🟢 **Yes**: Using AI to autocomplete code snippets.
 - 🟢 **Yes**: Using AI to generate code that I understand and can
