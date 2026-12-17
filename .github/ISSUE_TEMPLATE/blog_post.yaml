@@ -15,6 +15,7 @@
 name: Blog Post Idea
 description: "Use this template to suggest a blog post idea."
 title: "[blog-post]: {{ title }}"
+type: Blog Post
 labels:
   - blog-post
 

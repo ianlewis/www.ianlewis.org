@@ -2,6 +2,7 @@
 name: Feature request
 about: Suggest an idea
 title: "[feature]"
+type: Feature
 labels: enhancement, triage
 ---
 

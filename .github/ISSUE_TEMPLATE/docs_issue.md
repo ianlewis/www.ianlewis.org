@@ -2,6 +2,7 @@
 name: Documentation
 about: An idea or bug in docs
 title: "[docs]"
+type: Feature
 labels: documentation, triage
 ---
 
