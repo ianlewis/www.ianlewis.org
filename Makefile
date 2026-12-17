@@ -496,6 +496,7 @@ format-check: ## Check that files are properly formatted.
 		exit 1
 	fi
 	$(MAKE) format
+	$(MAKE) license-headers
 	exit_code=0
 	if [ -n "$$(git diff)" ]; then
 		>&2 echo "Some files need to be formatted. Please run '$(MAKE) format' and try again."
