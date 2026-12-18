@@ -14,10 +14,10 @@ render_with_liquid: false
 
 - [Jensen Huang and the Myth of Indispensability](https://www.theatlantic.com/newsletters/2026/11/jensen-huang-indispensability-myth-nvidia-replacement/689483/) -- _Will Gottsegen, The Atlantic_
 
-    The idea that Jensen Huang could return as Nvidia's CEO after being
+    The idea that Jensen Huang could return as NVIDIA's CEO after being
     unanimously fired by the board of directors is really something. Not having
     relationships with customers, partners, and employees is the _bare minimum_
-    and should be a firable offense for any employee, _especially_ the CEO.
+    and should be a fireable offense for any employee, _especially_ the CEO.
 
     My [notes](https://readwise.io/reader/shared/01m7rm5j2at1x75rqxesms174j) on
     Readwise.
