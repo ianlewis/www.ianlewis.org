@@ -52,9 +52,9 @@ layout: default
               {%- comment -%}
                 TODO(#315): Truncating text can cut off html entities
               {%- endcomment -%}
-              {{ post.content | strip_html | truncate: 500 | escape | strip_newlines }}
+              {{ post.content | strip_html | normalize_whitespace | truncate: 500 | escape }}
             {%- else -%}
-              {{ post.content | strip_html | truncatewords: 100 | escape | strip_newlines }}
+              {{ post.content | strip_html | normalize_whitespace | truncatewords: 100 | escape }}
             {%- endif -%}
           </div>
         </li>
