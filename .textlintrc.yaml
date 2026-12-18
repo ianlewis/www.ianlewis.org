@@ -20,9 +20,6 @@ filters:
 rules:
   spelling:
     language: "en"
-    # Allow accented characters and apostrophes in words
-    wordDefinitionRegexp: "/\\b[\\w\u00C0-\u017F']+\\b/g"
-
     # NOTE: Skip patterns must be enclosed by word boundaries (\b) to avoid
     #       partial matches within other words.
     skipPatterns:
@@ -34,7 +31,7 @@ rules:
       - "/\\b(CHANGELOG|Changelog)\\b/g"
       - "/\\bCODEOWNER\\b/g"
       - "/\\bCLA\\b/g"
-      - "/\\bCLI\\b/g"
+      - "/\\bCLIs?\\b/g"
       - "/\\bCVSS\\b/g"
       - "/\\bDCO\\b/g"
       - "/\\bOSS\\b/g"
@@ -73,7 +70,8 @@ rules:
       - "/\\b[Uu]serspace\\b/g"
       - "/\\b[Vv]endored\\b/g"
       - "/\\b[Vv]irtualenv\\b/g"
-      - "/\\bv?[0-9]+\\b/g"
+      - "/\\br?[0-9]+\\b/g" # e.g. r1, r2, r3 (releases)
+      - "/\\bv?[0-9]+\\b/g" # e.g. v1, v2, v3 (versions)
       - ":white_check_mark:"
 
       # Common
@@ -106,6 +104,7 @@ rules:
       - "/\\bAnkit\\b/g"
       - "/\\bAndrii\\b/g"
       - "/\\bArges\\b/g"
+      - "/\\bAriana\\b/g"
       - "/\\bArko\\b/g"
       - "/\\bArmin\\b/g"
       - "/\\bAtamel\\b/g"
@@ -124,8 +123,9 @@ rules:
       - "/\\bBria\\b/g"
       - "/\\bBrooker\\b/g"
       - "/\\bCalabro\\b/g"
-      - "/\\bCayden\\b/g"
+      - "/\\bCapoot\\b/g"
       - "/\\bCallum\\b/g"
+      - "/\\bCayden\\b/g"
       - "/\\bChameera\\b/g"
       - "/\\bCollison\\b/g"
       - "/\\bColton\\b/g"
@@ -134,6 +134,7 @@ rules:
       - "/\\bCrawshaw\\b/g"
       - "/\\bDaisuke\\b/g"
       - "/\\bDaito\\b/g"
+      - "/\\bDamola\\b/g"
       - "/\\bDaskalou\\b/g"
       - "/\\bDeBlasio\\b/g"
       - "/\\bDeacalion\\b/g"
@@ -154,6 +155,7 @@ rules:
       - "/\\bEnamoto\\b/g"
       - "/\\bEno\\b/g"
       - "/\\bFikes\\b/g"
+      - "/\\bFilippo\\b/g"
       - "/\\bFong\\b/g"
       - "/\\bFoppe\\b/g"
       - "/\\bFumi\\b/g"
@@ -197,6 +199,7 @@ rules:
       - "/\\bKamaelia\\b/g"
       - "/\\bKaplan\\b/g"
       - "/\\bKaruppasamy\\b/g"
+      - "/\\bKhandelwal\\b/g"
       - "/\\bKinomiya\\b/g"
       - "/\\bKitamura\\b/g"
       - "/\\bKlabnik\\b/g"
@@ -234,6 +237,7 @@ rules:
       - "/\\bMikael\\b/g"
       - "/\\bMowshowitz\\b/g"
       - "/\\bMoraes\\b/g"
+      - "/\\bMorenikeji\\b/g"
       - "/\\bMorimoto\\b/g"
       - "/\\bMoriyoshi\\b/g"
       - "/\\bMaroney\\b/g"
@@ -285,6 +289,7 @@ rules:
       - "/\\bSudachi\\b/g"
       - "/\\bSuenaga\\b/g"
       - "/\\bSundar\\b/g"
+      - "/\\bSwati\\b/g"
       - "/\\bTamir\\b/g"
       - "/\\bTakanori\\b/g"
       - "/\\bTakashi\\b/g"
@@ -308,6 +313,7 @@ rules:
       - "/\\bXiao\\b/g"
       - "/\\bXinkai\\b/g"
       - "/\\bXu\\b/g"
+      - "/\\bValsorda\\b/g"
       - "/\\bVander\\b/g"
       - "/\\bVechev\\b/g"
       - "/\\bVella\\b/g"
@@ -354,7 +360,7 @@ rules:
       - "/\\b[Ff]eiz\\b/g"
       - "/\\bghananigans\\b/g" # Ghanan Gowripalan
       - "/\\bhiyosi\\b/g"
-      - "/\\b[Ii]an[Mm]?[Ll]ewis\\b/g"
+      - "/\\b[Ii]an[Mm]?[Ll]ewis\\b/g" # My handle
       - "/\\bjbking\\b/g"
       - "/\\bjoehewitt\\b/g"
       - "/\\bkaz\\b/g"
@@ -406,6 +412,7 @@ rules:
       - "/\\bBeProud\\b/g"
       - "/\\bBluesky\\b/g"
       - "/\\bBitbucket\\b/g"
+      - "/\\bCNBC\\b/g" # Consumer News and Business Channel
       - "/\\bChainguard\\b/g" # Supply chain security company
       - "/\\bCloudflare\\b/g" # Web infrastructure and security company
       - "/\\bCoreOS\\b/g"
@@ -432,8 +439,10 @@ rules:
       - "/\\bPortSwigger\\b/g" # Web security company known for Burp Suite
       - "/\\bPlanetScale\\b/g" # PlanetScale database platform
       - "/\\bPromptArmor\\b/g" # Security company
+      - "/\\bRakuten\\b/g" # Japanese e-commerce and online retail company
       - "/\\bShopify\\b/g" # E-commerce platform
       - "/\\bSoftBank\\b/g" # Japanese multinational conglomerate
+      - "/\\bSpaceX\\b/g" # Aerospace manufacturer
       - "/\\bStacklok\\b/g" # Stacklok, Security company
       - "/\\bStockApp\\b/g"
       - "/\\bStunlock\\b/g" # Stunlock Studios, game developer
@@ -445,6 +454,7 @@ rules:
       - "/\\bVimeo\\b/g" # Video hosting platform
       - "/\\bWebFaction\\b/g" # Web hosting service
       - "/\\bWindsurf\\b/g" # Windsurf, AI IDE
+      - "/\\bXint\\b/g"
       - "/\\bdotCloud\\b/g" # PaaS company (predecessor to Docker)
       - "/\\bgrith\\b/g" # grith.ai : AI sandboxing tool
 
@@ -454,6 +464,7 @@ rules:
       - "/\\b3GS\\b/g" # iPhone 3GS
       - "/\\bATND\\b/g" # Japanese event platform (atnd.org)
       - "/\\bAnkiHub\\b/g" # AnkiHub, a platform for sharing Anki flashcards
+      - "/\\bAntigravity\\b/g" # Google Antigravity AI harness
       - "/\\bBigtable\\b/g" # Google Bigtable
       - "/\\bChromeOS\\b/g" # Chrome OS operating system
       - "/\\bCodeMender\\b/g" # AI agent for finding security vulnerabilities
@@ -674,7 +685,6 @@ rules:
       - "/\\bp[0-9]+\\b/g" # e.g. p1 (priority levels), p95, p99 (percentiles)
       - "/\\bL[0-9]+\\b/g" # e.g. L1, L2, L3 (levels, e.g. cache)
 
-      - "/\\bAutoscaling\\b/g"
       - "/\\bDockerfiles?\\b/g" # Docker configuration file
       - "/\\bGooglers?\\b/g" # Google employee
       - "/\\bGoogley\\b/g" # Google-like, characteristic of Google
@@ -685,9 +695,8 @@ rules:
       - "/\\bnosplit\\b/g" # Go compiler directive
       - "/\\b[Aa]ddons?\\b/g"
       - "/\\b[Aa]cyclic\\b/g" # not displaying or forming part of a cycle.
-      - "/\\b[Aa]utocomplete\\b/g"
-      - "/\\b[Aa]utoscaler\\b/g"
-      - "/\\b[Aa]utoscaling\\b/g"
+      - "/\\b[Aa]utocomplet(e|ion)\\b/g"
+      - "/\\b[Aa]utoscal(er|ing)\\b/g"
       - "/\\b[Bb]ackends?\\b/g" # the server side of a client-server system
       - "/\\b[Bb]ackpressure\\b/g" # pressure that opposes the desired flow
       - "/\\b[Bb]alancers?\\b/g" # e.g. load balancer
@@ -698,6 +707,7 @@ rules:
       - "/\\b[Cc]omparator\\b/g" # compare + ator
       - "/\\b[Cc]onnectability\\b/g" # Ability to connect
       - "/\\b[Cc]ryptographic(ally)?\\b/g" # relating to cryptography
+      - "/\\b[Cc]yber\\b/g" # relating to computers or computer networks
       - "/\\b[Dd]eclarative(ly)?\\b/g"
       - "/\\b[Dd]enormalize\\b/g" # to convert from normalized form
       - "/\\b[Dd]esync(hronized?)?\\b/g" # to become unsynchronized
@@ -732,6 +742,7 @@ rules:
       - "/\\b[Ss]andboxing\\b/g" # process of isolating
       - "/\\b[Ss]corecarding\\b/g" # Scorecarding (process of evaluating)
       - "/\\b[Ss]erverless\\b/g"
+      - "/\\b[Ss]ubdirectories\\b/g" # sub + directories
       - "/\\b[Ss]uperintelligence\\b/g" # super + intelligence (stupid AI terms)
       - "/\\b[Ss]tylesheets?\\b/g"
       - "/\\b[Tt]estbed\\b/g"
@@ -792,6 +803,7 @@ rules:
       - "/\\bDTD\\b/g" # Document Type Definition
       - "/\\bEBS\\b/g" # Amazon Elastic Block Store
       - "/\\bEC2\\b/g" # Amazon Elastic Compute Cloud
+      - "/\\bECC\\b/g" # Elliptic Curve Cryptography
       - "/\\bEOL\\b/g" # End of Line
       - "/\\bFaaS\\b/g" # Function as a Service
       - "/\\bFOMA\\b/g" # Freedom of Mobile multimedia Access (DOCOMO)
@@ -852,6 +864,7 @@ rules:
       - "/\\bRCE\\b/g" # Remote Code Execution
       - "/\\bRDBMS\\b/g" # Relational Database Management System
       - "/\\bRPCs?\\b/g" # Remote Procedure Call
+      - "/\\bRSA\\b/g" # Rivest–Shamir–Adleman (cryptosystem)
       - "/\\bRSS\\b/g" # Really Simple Syndication
       - "/\\bSCM\\b/g" # Source Code Management
       - "/\\bSDKs?\\b/g" # Software Development Kit
@@ -911,6 +924,8 @@ rules:
       - "/\\b[Dd]umbed-down\\b/g"
       # https://dictionary.cambridge.org/dictionary/english/explainer
       - "/\\b[Ee]xplainer\\b/g" # One who explains
+      # https://www.dictionary.com/browse/fireable
+      - "/\\b[Ff]ireable\\b/g" # Capable of being fired
       # https://dictionary.cambridge.org/dictionary/english/incentivize
       - "/\\b[Ii]ncentivized?\\b/g" # Provided with an incentive
       # https://dictionary.cambridge.org/dictionary/english/modernization
@@ -918,6 +933,8 @@ rules:
       - "/\\b[Mm]odernizations?\\b/g" # the process of modernizing
       # https://www.merriam-webster.com/dictionary/per%20capita
       - "/\\b[Pp]er\\scapita\\b/g" # per person
+      # https://dictionary.cambridge.org/dictionary/english/reproducibly
+      - "/\\b[Rr]eproducibly\\b/g" # in a reproducible manner
       # https://en.wiktionary.org/wiki/uncurated
       - "/\\b[Uu]ncurated\\b/g" # not curated
       # https://dictionary.cambridge.org/dictionary/english/varyingly

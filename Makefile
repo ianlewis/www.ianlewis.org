@@ -619,6 +619,7 @@ textlint: $(REPO_ROOT)/node_modules/.installed $(AQUA_ROOT_DIR)/.installed ## Ru
 			':!:content/.well-known' \
 			':!:content/*.pem.pub.txt' \
 			':!:content/_drafts' \
+			':(exclude,glob)content/*.md' \
 			| while IFS='' read -r f; do [ -f "$${f}" ] && echo "$${f}" || true; done
 	)
 	if [ "$${files}" == "" ]; then
