@@ -31,8 +31,12 @@ $mobile-width: 768px;
 // NOTE: "normal" devices are mobile-width < x < big-screen-width
 
 // big-screen-width is the min width of very large screens. Big screens are
-// w <= big-screen-width.
+// w >= big-screen-width.
 $big-screen-width: 1600px;
+
+// big-screen-height is the min height of very large screens. Big screens are
+// h >= big-screen-height.
+$big-screen-height: 850px;
 
 // left-width is the width of the left-side menu.
 $left-width: 280px;
