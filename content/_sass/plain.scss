@@ -230,7 +230,7 @@ main {
       }
     }
 
-    @media screen and (min-width: vars.$mobile-width + 1) and (height <= 700px) {
+    @media screen and (min-width: vars.$mobile-width + 1) and (height < vars.$big-screen-height) {
       h2 {
         margin-top: 10px;
       }
