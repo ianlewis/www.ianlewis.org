@@ -47,14 +47,14 @@ layout: default
               </ul>
             {%- endif -%}
           </div>
-          <div class="post">
-            {%- if post.blog == 'jp' -%}
+          <div class="post p-summary">
+            {%- if post.blog == 'jp' or post.lang == 'ja' -%}
               {%- comment -%}
                 TODO(#315): Truncating text can cut off html entities
               {%- endcomment -%}
-              {{ post.content | strip_html | truncate: 150 | escape }}
+              {{ post.content | strip_html | truncate: 500 | escape | strip_newlines }}
             {%- else -%}
-              {{ post.content | strip_html | truncate: 250 | escape }}
+              {{ post.content | strip_html | truncatewords: 100 | escape | strip_newlines }}
             {%- endif -%}
           </div>
         </li>

@@ -203,16 +203,12 @@
       {%- endcapture %}
         {{ footer }}
       </section>
-      <section class="content">
-        {{ content }}
-      </section>
-      <footer class="condensed">
-        {{ footer }}
-      </footer>
+      <section class="content">{{ content }}</section>
+      <footer class="condensed">{{ footer }}</footer>
     </main>
-    {% if site.plainwhite.dark_mode %}
+    {%- if site.plainwhite.dark_mode %}
       <script src="{{ "/assets/js/darkmode.js" | relative_url }}"></script>
-    {% endif %}
+    {%- endif %}
 
     {%- if site.plainwhite.analytics_id -%}
       <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.plainwhite.analytics_id }}"></script>
