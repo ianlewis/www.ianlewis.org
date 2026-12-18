@@ -31,7 +31,7 @@ render_with_liquid: false
 
 - [4 Vulnerabilities That Enabled a gVisor Escape: Defense in Depth in the AI Era](https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape) -- _Xint_
 
-    This is the technical write up of the gVisor vulnerability by Xint. This post
+    This is the technical write-up of the gVisor vulnerability by Xint. This post
     puts more emphasis on the impact of the vulnerability to AI agent sandboxes
     before going into the details of the vulnerability itself. Normally, I would
     read this as the researcher trying to exaggerate the impact of the
