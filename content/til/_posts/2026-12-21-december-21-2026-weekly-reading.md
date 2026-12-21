@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "TIL: December 21, 2026 - Weekly Reading: Maintaining Rigor in the AI Era"
-date: "2026-12-20 00:00:00 +0900"
+date: "2026-12-21 10:30:00 +0900"
 blog: til
 tags:
     - weekly-reading
