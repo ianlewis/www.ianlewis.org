@@ -47,7 +47,7 @@ render_with_liquid: false
     My [notes](https://rfd.shared.oxide.computer/rfd/0801) on
     Readwise.
 
-- [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding/) -- __Kai Chen, OpenAI_
+- [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding/) -- _Kai Chen, OpenAI_
 
     OpenAI says they are committed to preserving human understanding of their
     models and pacing development to ensure it's maintained. However, there
@@ -57,12 +57,11 @@ render_with_liquid: false
     The article also kind of speaks as if they have a full understanding of
     current models and it's just the future ones we need to worry about. This
     doesn't match with my experience. Dario Amodei even recently said that we
-    don't how current models work on his recent interview on 60 minutes[^1].
+    don't how current models work on his recent [interview on 60
+    minutes](content/til/_posts/2026-12-20-december-21-2026-weekly-reading.md).
 
     Until model developers start matching words with actions I'm afraid they'll
     lose more of the public's trust.
 
     My [notes](https://readwise.io/reader/shared/01m9wykr0jn3ftsv6dcbw9h41t) on
     Readwise.
-
-[^1]: https://www.youtube.com/watch?v=S3NO9K2mSmU
