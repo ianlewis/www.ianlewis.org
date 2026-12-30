@@ -608,7 +608,7 @@ ruff: $(AQUA_ROOT_DIR)/.installed ## Runs the ruff linter.
 	fi
 
 .PHONY: textlint
-textlint: $(REPO_ROOT)/node_modules/.installed $(AQUA_ROOT_DIR)/.installed ## Runs the textlint linter.
+textlint: $(REPO_ROOT)/node_modules/.installed ## Runs the textlint linter.
 	@echo "Running textlint..."
 	files=$$(
 		git ls-files --deduplicate \
