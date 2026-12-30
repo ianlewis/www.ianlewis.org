@@ -717,7 +717,7 @@ rules:
       - "/\\b[Dd]ocstrings?\\b/g" # Python documentation strings
       - "/\\b[Ee]ncodings?\\b/g" # Encoding schemes (e.g. UTF-8)
       - "/\\b[Ee]xecutables\\b/g" # plural of executable
-      - "/\\b[Ee]xfiltrat((e(s|d)?)|(ing))\\b/g" # To steal data from a system
+      - "/\\b[Ee]xfiltrat((e(s|d)?)|(ing|ion))\\b/g" # To steal data from a system
       - "/\\b[Ff]avicons?\\b/g" # Favorite icons
       - "/\\b[Ff]iletype\\b/g" # file + type
       - "/\\b[Ff]rontend\\b/g" # the client side of a client-server system
