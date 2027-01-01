@@ -22,7 +22,7 @@ layout: default
 
     {%- for post in paginator.posts -%}
       {%- if post.tags contains page.tag and post.categories contains page.category -%}
-        <li class="h-entry" lang="{{ post.lang | default:"en" }}">
+        <li class="h-entry" lang="{{ post.lang | default:'en' }}">
           {%- assign date_format = site.plainwhite.date_format | default: '%b %-d, %Y' -%}
           <a class="post-link" href="{{ post.url | relative_url }}">
             <h2 class="post-title p-name">{{ post.title | escape }}</h2>
@@ -32,7 +32,7 @@ layout: default
               <i class="icon-calendar"></i
               ><time
                 class="dt-published"
-                datetime="{{ post.date | date: "%Y-%m-%dT%H:%M:%S%z" }}"
+                datetime="{{ post.date | date: '%Y-%m-%dT%H:%M:%S%z' }}"
               >
                 {{- post.date | date: date_format -}}
               </time>
